@@ -1,0 +1,6 @@
+{
+  "name": "A&W Malaysia RootyPoints",
+  "description": "Interactive web prototype of the upgraded A&W Malaysia RootyPoints app, self-ordering kiosk, and context-aware AI recommendation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
